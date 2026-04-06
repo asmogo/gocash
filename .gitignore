@@ -1,0 +1,8 @@
+/wallet.db*
+/wallet.db
+/cdgo
+/gocash
+/.idea/
+/.claude/
+.DS_Store
+/config/
