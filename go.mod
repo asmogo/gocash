@@ -36,8 +36,3 @@ require (
 	golang.org/x/sys v0.38.0 // indirect
 	golang.org/x/text v0.3.8 // indirect
 )
-
-// v0.16.0 darwin/arm64 dylib is missing ffi_cdk_ffi_rust_future_{complete,free,poll}_pointer
-// symbols. This replace patches in the v0.15.x dylib (ABI-compatible) until upstream fixes
-// the release. Remove once cashubtc/cdk-go cuts a corrected v0.16.x tag.
-replace github.com/cashubtc/cdk-go v0.16.0 => ../cdk-go
